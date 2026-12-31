@@ -25,8 +25,8 @@ modules:
   sources:
   - type: git
     url: https://github.com/TechxArtisanStudio/Openterface_QT
-    commit: 0edec3d88ac419ecd81eec2d27e851257921df48
-    tag: v0.5.34
+    commit: 8b13298374b7855da981177e4ecd2104c01ff495
+    tag: v0.5.35
   build-options:
     env:
     - QT_SELECT=qt6
